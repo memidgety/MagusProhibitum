@@ -1,7 +1,7 @@
-1. Choose a [[8. Racial Traits|race]]
-2. Choose a [[7.a Backgrounds|background]]
-3. Choose 3 [[5. Faults|Faults]]
-4. Choose a [[9. Professions|Profession]] and pick 1 Profession Trait
+1. Choose a [[Racial Traits|race]]
+2. Choose a [[Backgrounds|background]]
+3. Choose 3 [[Faults|Faults]]
+4. Choose a [[Professions|Profession]] and pick 1 Profession Trait
 5. Choose a [[Vice]] and Vice Purveyor
 	-  **Faith**: You’re dedicated to an unseen power, forgotten god, ancestor, etc.
 	-  **Gambling**: You crave games of chance, betting on sporting events, etc.
@@ -10,14 +10,14 @@
 	-  **Pleasure**: Gratification from lovers, food, drink, drugs, art, theater, etc.
 	-  **Stupor**: You seek oblivion in the abuse of drugs, drinking to excess, getting beaten to a pulp in the fighting pits, etc.
 	-  **Weird**: You experiment with strange essences, consort with rogue supernatural creatures, observe bizarre rituals or taboos, etc.
-6. Allocate 3 [[4. Skills and Attributes|Skill points]], with at most 2 different skills from a category, and none of which can be ranked up past 2.
-	1. Your [[4. Skills and Attributes|Attributes]] are determined by how many unique skills in each category you have.
-7. Choose 2 [[8. Racial Traits|Racial Traits]] - 1 must be from your race, and the other can be from another
+6. Allocate 3 [[Skills and Attributes|Skill points]], with at most 2 different skills from a category, and none of which can be ranked up past 2.
+	1. Your [[Skills and Attributes|Attributes]] are determined by how many unique skills in each category you have.
+7. Choose 2 [[Racial Traits|Racial Traits]] - 1 must be from your race, and the other can be from another
 	1. Alternative choose 2 from any race
-8. Make a Friend and Rival from another [[17. Factions|Faction]]
+8. Make a Friend and Rival from another [[Factions|Faction]]
 	1. Are they a close friend, trustworthy ally, family member, lover?
 	2. Are the a rival, enemy, betrayed partner, etc?
 9. Choose a name and describe your character
-10. [[10. Gear|Gear]] is picked before a job
+10. [[Gear|Gear]] is picked before a job
 	1. Pick a Defining Item
 	

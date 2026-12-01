@@ -1,21 +1,21 @@
 ## Contents
 **Core Races**
-[[8. Racial Traits#Humans|Humans]]
-[[8. Racial Traits#Elves|Elves]]
-[[8. Racial Traits#Dwarves|Dwarves]]
-[[8. Racial Traits#Orcs|Orcs]]
-[[8. Racial Traits#Halfling|Halfling]]
-[[8. Racial Traits#Gnomes|Gnomes]]
+[[Racial Traits#Humans|Humans]]
+[[Racial Traits#Elves|Elves]]
+[[Racial Traits#Dwarves|Dwarves]]
+[[Racial Traits#Orcs|Orcs]]
+[[Racial Traits#Halfling|Halfling]]
+[[Racial Traits#Gnomes|Gnomes]]
 
 **Supernatural Races**
-[[8. Racial Traits#Vampires|Vampires]]
-[[8. Racial Traits#Giantkin|Giantkin]]
-[[8. Racial Traits#Feykin|Feykin]]
-[[8. Racial Traits#Gargoyle|Gargoyles]]
-[[8. Racial Traits#Goblin|Goblins]]
-[[8. Racial Traits#Demonkin|Demonkin]]
-[[8. Racial Traits#Dragonkin|Dragonkin]]
-[[8. Racial Traits#Beastkin|Beastkin]]
+[[Racial Traits#Vampires|Vampires]]
+[[Racial Traits#Giantkin|Giantkin]]
+[[Racial Traits#Feykin|Feykin]]
+[[Racial Traits#Gargoyle|Gargoyles]]
+[[Racial Traits#Goblin|Goblins]]
+[[Racial Traits#Demonkin|Demonkin]]
+[[Racial Traits#Dragonkin|Dragonkin]]
+[[Racial Traits#Beastkin|Beastkin]]
 
 ## Core Races
 
@@ -44,7 +44,7 @@ choose to mark and replace it with a new language.
 Given scraps, time, or chaos, humans can make things work. Gain +1d when improvising tools, makeshift solutions, or unorthodox plans. You can produce a simple, mundane item once per session even if you lack the supplies.
 
 **Open Hands, Open Heart** 3-Track Trait
-Whenever you or your crew successfully defuse a situation that was heading toward a fight, clear a mark of [[5. Faults|fault]].
+Whenever you or your crew successfully defuse a situation that was heading toward a fight, clear a mark of [[Faults|fault]].
 
 **Unremarkable** 2-Track Trait
 Sometimes the greatest power is blending in. Humans are forgettable enough that they get +1d to avoid notice in crowds, pass as locals, or deflect suspicion.
@@ -61,10 +61,10 @@ Naturally lithe and agile, elves are hard to land a hit on. Never take a cut whe
 Elves perceive what others overlook. When detecting danger, noticing subtle details, or reacting to sudden changes treat partial successes as full successes.
 
 **Whisperstep** 2-Track Trait
-Tread lightly, leaving almost no trace. When moving quietly, crossing natural terrain, or slipping past attention, you gain +1d. You may [[5. Faults#Pushing yourself|push yourself]] to vanish from view in a swirl of foliage, shadow, or starlight - gaining a brief window of perfect concealment.
+Tread lightly, leaving almost no trace. When moving quietly, crossing natural terrain, or slipping past attention, you gain +1d. You may [[Faults#Pushing yourself|push yourself]] to vanish from view in a swirl of foliage, shadow, or starlight - gaining a brief window of perfect concealment.
 
 **Timeworn Resilience** 3-Track Trait
-Long lifespans have taught elves how to outlast hardship. Clear 1 more fault during [[13. Long Rests|Long Rests]].
+Long lifespans have taught elves how to outlast hardship. Clear 1 more fault during [[Long Rests|Long Rests]].
 
 **Enduring Perspective** 3-Track Trait
 Long life breeds patience. Gain +1d on actions requiring multi-step planning. You may also assist an ally in a plan dealing with timed elements without marking fault.
@@ -116,13 +116,13 @@ Orcs can keep going even when others could not. Remove 3 wounds when all wounds 
 Deception is frowned upon in Orcish cultures - clear intent and plain speech solves problems. Gain +1d when negotiating, commanding, or persuading through telling the truth - even when it is blunt or uncomfortable. Once per session you may determine if someone is lying to you.
 
 **Blood Before Steel** 3-Track Trait
-An orc’s strength is inseparable from their people. When acting to protect, aid, or avenge an ally, gain +1 impact. If an ally were to take wounds, you may [[5. Faults#Pushing yourself|push yourself]] to take those wounds instead (if narrative allows it).
+An orc’s strength is inseparable from their people. When acting to protect, aid, or avenge an ally, gain +1 impact. If an ally were to take wounds, you may [[Faults#Pushing yourself|push yourself]] to take those wounds instead (if narrative allows it).
 
 **Chiseled Charm** 4-Track Trait
 Born with wonderfully set features, orcs can lead with charisma. Gain +1d vs those whom admire you. 
 
 **Mired Past** 3-Track Trait
-Orcs were often targeted with prejudice in the past, they have learned from past misgivings. When you [[5. Faults#Pushing yourself|push yourself]], you may ignore one wound consequence or one fault - this can be determined after the result of the roll. 
+Orcs were often targeted with prejudice in the past, they have learned from past misgivings. When you [[Faults#Pushing yourself|push yourself]], you may ignore one wound consequence or one fault - this can be determined after the result of the roll. 
 
 **Peak Physique** 1-Track Trait
 Whether through large frame, force of will, or raw strength, orcs are accustomed with bearing burdens. Mark to increase your load by one category. 
@@ -182,7 +182,7 @@ ___
 Rolls made to heal an injury you're suffering from treat partial successes as full successes. Once per session you may remove 2 marks from faults when healing.
 
 **Vampiric Sight** 3-Track Trait
-Vampires can see in the dark with utmost clarity. Do not take penalties from darkness. You can [[5. Faults#Pushing yourself|push yourself]] to see weak points in mortal creatures.
+Vampires can see in the dark with utmost clarity. Do not take penalties from darkness. You can [[Faults#Pushing yourself|push yourself]] to see weak points in mortal creatures.
 
 **Dominate** 2-Track Trait
 Whether attractive or intimidating, vampires have an uncanny ability to persuade others. Treat partial successes as full successes when attempting to get another to do your bidding.
@@ -191,13 +191,13 @@ Whether attractive or intimidating, vampires have an uncanny ability to persuade
 The sun severely weakens vampires. When doing any action in natural light take 1 Cut. Gain resistance to  wounds (take half damage and round up) to all but holy and silver effects.
 
 **Children of the Night** 3-Track Trait
-Some vampires have the ability to change shapes. [[5. Faults#Pushing yourself|Push yourself]] to change shape to a bat, wolf, mist or smoke. Exit the form at anytime. 
+Some vampires have the ability to change shapes. [[Faults#Pushing yourself|Push yourself]] to change shape to a bat, wolf, mist or smoke. Exit the form at anytime. 
 
 **Life Blood** 3-Track Trait
-You are what you eat. Mark a fault to [[5. Faults#Pushing yourself|push yourself]] to consume a large amount of blood from a victim, healing 2 wounds in the process. 
+You are what you eat. Mark a fault to [[Faults#Pushing yourself|push yourself]] to consume a large amount of blood from a victim, healing 2 wounds in the process. 
 
 **Predatory Poise** 3-Track Trait
-Your body is unnaturally balanced and precise.  When you [[5. Faults#Pushing yourself|push yourself]] for physical actions, you may add +1d **and** +1 impact (only marking 2 faults).
+Your body is unnaturally balanced and precise.  When you [[Faults#Pushing yourself|push yourself]] for physical actions, you may add +1d **and** +1 impact (only marking 2 faults).
 
 **Blood-Bond** 4-Track Trait
 You can forge a psychic or emotional tie with someone whose blood you have tasted. You may communicate with anyone you have bitten for the next 24-hours. You may aid them regardless of the distance.
@@ -240,12 +240,12 @@ Born from fey and man, changelings have a unique ability to alter their appearan
 You can feel the manifestations of others emotions. You can tell what emotions someone has.
 
 **Bound by Obligation** 3-Track Trait
-Fey are bound by the oaths they make. When you make a deal, you may Mark this trait to bind all parties involved to fey tradition. If anyone breaks the deal, they become "Cursed" and increase their [[6. Consequences & Wounds#Wounds|wound]] tier by 1(similar to taking 5 wounds).
+Fey are bound by the oaths they make. When you make a deal, you may Mark this trait to bind all parties involved to fey tradition. If anyone breaks the deal, they become "Cursed" and increase their [[Consequences & Wounds#Wounds|wound]] tier by 1(similar to taking 5 wounds).
 
 ### Gargoyle
 ___
 **Stone Skinned** 4-Track Trait
-Your skin is as hard as stone. Once per session you may reduce wounds taken from a single attack or mishap to 0 by [[5. Faults#Pushing yourself|pushing yourself]].
+Your skin is as hard as stone. Once per session you may reduce wounds taken from a single attack or mishap to 0 by [[Faults#Pushing yourself|pushing yourself]].
 
 **Vigilant Watch** 3-Track Trait
 Gargoyles have acute senses and a natural predisposition for observation.  Gain +1d when surveying terrain, keeping watch, or detecting subtle movement or magical shifts. You cannot be surprised by environmental hazards or hidden intruders.
@@ -257,7 +257,7 @@ Your stone body is resistant to extreme temperature and magical blight. Reduce c
 Your intimidating visage and unnatural posture unnerves others, often making them hesitate in crucial moments. Gain +1d on intimidation, commanding presence, or social roles where awe, fear, or respect matters. 
 
 **Paradoxical Flight** 2-Track Trait
-Though heavy as stone, some gargoyles have gained the ability to fly short distances. [[5. Faults#Pushing yourself|Push yourself]] to gain the ability to fly for a short duration.
+Though heavy as stone, some gargoyles have gained the ability to fly short distances. [[Faults#Pushing yourself|Push yourself]] to gain the ability to fly for a short duration.
 
 **Stilled Silence** 3-Track Trait
 Stilled Gargoyles are often mistaken for statues in the background. Treat partial successes as full successes when taking an action that benefits from staying still - hiding, listening, etc.
@@ -297,7 +297,7 @@ Magic is not hidden to demons. Gain +1d when trying to deduce what a magical eff
 Demonkin tend to command attention - through beauty, menace, confidence, or an unsettling aura, their presence can be difficult to ignore. Mark 1 fault to make other see you in a more positive light.
 
 **Soul Sight** 2-Track Trait
-Some Demonkin have retained their ability to see the lifeforce of another. You can [[5. Faults#Pushing yourself|push yourself]] to see the weaknesses of the creature. You get **+1d** to influence them or to deal harm to them for the rest of the scene.
+Some Demonkin have retained their ability to see the lifeforce of another. You can [[Faults#Pushing yourself|push yourself]] to see the weaknesses of the creature. You get **+1d** to influence them or to deal harm to them for the rest of the scene.
 ### Dragonkin
 ___
 **Scaled Exterior** 5-Track trait
@@ -313,7 +313,7 @@ The Dragonkin culture respects cunning and strategy over just raw power. Get +1d
 Dragonkin are known to be great collectors. Gain +1 Gear slot. This slot is not counted when determining weight. When you have 4 Cash on you, you may mark this trait to get increased effect on an action.
 
 Winged Terror 2-Track Trait
-A pair of wings displays your noble ancestry. These wings allow you to glide rather than fall. [[5. Faults#Pushing yourself|Push yourself]] to fly for a short time.
+A pair of wings displays your noble ancestry. These wings allow you to glide rather than fall. [[Faults#Pushing yourself|Push yourself]] to fly for a short time.
 
 ### Beastkin
 ___

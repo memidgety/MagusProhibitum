@@ -30,10 +30,10 @@ You can leverage Faults to push yourself for greater performance. When you push 
 The ability to push yourself for +1d means you effectively have at least 1d in every action as long as you have stress to burn. Even 1d gives you a 50/50 chance of success. This is what being a professional is in the game system. Even when you have no training, you can draw upon extra reservoirs of knowledge, tenacity, or luck. (A much better chance than rolling 2d and taking the lowest when you have zero dots.) It’s important to remember this! Some players tend to forget and dismiss actions for which they have zero dots. *“Nah, I can’t do that. I don’t have Focus. I’d have to roll 2d and take the worst.”* As long as you have stress to burn, you can get 1d and give any action a decent shot.
 
 ### Resisting damage
-When taking any form of damage, you can mark any number of faults instead of taking that many marks on your traits. Faults does not count towards the tally for [[6. Consequences & Wounds#Wounds|wounds]].
+When taking any form of damage, you can mark any number of faults instead of taking that many marks on your traits. Faults does not count towards the tally for [[Consequences & Wounds#Wounds|wounds]].
 
 ### Aiding an Ally
 You may aid an ally with an action, marking 1 fault and giving them +1d. Narratively state how you help them.
 
 ## Clearing Faults
-Faults can be cleared by doing downtime activities and indulging in vices. See [[13. Long Rests|long rests]] for more.
+Faults can be cleared by doing downtime activities and indulging in vices. See [[Long Rests|long rests]] for more.

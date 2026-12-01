@@ -1,10 +1,10 @@
 ## Contents
-[[9. Professions#Enforcer|Enforcer]]
-[[9. Professions#Hunter|Hunter]]
-[[9. Professions#Sleuth|Sleuth]]
-[[9. Professions#Socialite|Socialite]]
-[[9. Professions#Adherent|Adherent]]
-[[9. Professions#Arcane|Arcane]]
+[[Professions#Enforcer|Enforcer]]
+[[Professions#Hunter|Hunter]]
+[[Professions#Sleuth|Sleuth]]
+[[Professions#Socialite|Socialite]]
+[[Professions#Adherent|Adherent]]
+[[Professions#Arcane|Arcane]]
 
 ## Enforcer
 #### Starting Skills
@@ -24,7 +24,7 @@ Add +2 to your load limits; for instance Light: 5; Normal: 7; Heavy: 8;
 When you push yourself, you *display superhuman levels of strength,* and you do not take cut from Toughness based actions.
 
 **Just a Scratch** 3-Track
-When you take the Heal Wounds [[13. Long Rests#Healing Wounds|long rest]] action, you heal half of your traits rounded up.
+When you take the Heal Wounds [[Long Rests#Healing Wounds|long rest]] action, you heal half of your traits rounded up.
 
 **Warded** 1-Track
 Magic affecting you takes -1 impact. When dispelling magics, you do not take cut. 
@@ -95,7 +95,7 @@ ___
 - +1 Intuit or Study
 #### Traits
 **Life of the Party** 3-Track
-During a [[13. Long Rests|long rest]], you may give yourself or another crew member +1 long rest activity.
+During a [[Long Rests|long rest]], you may give yourself or another crew member +1 long rest activity.
 
 **Work Never Stops** 4-Track Trait
 At the end of downtime, you may mark this trait to gain +2 Cash.
@@ -113,7 +113,7 @@ You get **+1d** vs. a target with whom you have an intimate relationship.
 Gain **+1 Impact** when using gossip sources throughout the city.
 
 **Inspirational Companion** 5-Track Trait
-You may mark this trait to **[[5. Faults#Aiding an Ally|aid another]]**.
+You may mark this trait to **[[Faults#Aiding an Ally|aid another]]**.
 
 ___
 ## Artisan
@@ -158,7 +158,7 @@ When you are wounded by an opponent, you may mark this trait to get **+1d** to a
 You may **push yourself** to deescalate an enraged, desperate, or cornered opponent, you take **+1d** and improved effect. If you take on a personal risk - stepping into their reach, lowering your weapon, offering a meaningful concession, etc - you may mark 1 fault instead of 2 for pushing yourself.
 
 **Martyr** 1-Track Trait
-When you gain a **[[6. Consequences & Wounds#Wounds|wound tier]]**, your party gains **+1d** until the end of the scene.
+When you gain a **[[Consequences & Wounds#Wounds|wound tier]]**, your party gains **+1d** until the end of the scene.
 
 **Sanctuary** 4-Track Trait
 Whether it be the church, or a backroom of a store, there is always somewhere you can go to rest up. Anyone you take with you will receive hospitable treatment if they react in kind.

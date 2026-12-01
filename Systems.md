@@ -1,24 +1,24 @@
-[[2. Core System#POSITION|Position]]
-[[2. Core System#IMPACT|Impact]]
-[[2. Core System#Loaded Deal|Loaded Deals]]
-[[2. Core System#Cutting|Cutting]]
+[[Core System#POSITION|Position]]
+[[Core System#IMPACT|Impact]]
+[[Core System#Loaded Deal|Loaded Deals]]
+[[Core System#Cutting|Cutting]]
 
-[[2.a Prepared Actions|Flashbacks]]
+[[Prepared Actions|Flashbacks]]
 
 
-[[4. Skills and Attributes|Skills and Attributes]]
+[[Skills and Attributes|Skills and Attributes]]
 
-[[5. Faults#Mires|Mires]]
-	[[5. Faults#Pushing yourself|Pushing Yourself]]
-	[[5. Faults#Pushing yourself|Resisting Damage]]
-	[[5. Faults#Aiding an Ally|Aiding an ally]]
+[[Faults#Mires|Mires]]
+	[[Faults#Pushing yourself|Pushing Yourself]]
+	[[Faults#Pushing yourself|Resisting Damage]]
+	[[Faults#Aiding an Ally|Aiding an ally]]
 
-[[6. Consequences & Wounds]]
+[[Consequences & Wounds]]
 
-[[10. Gear|Gear Slots]]
+[[Gear|Gear Slots]]
 
-[[10.a Resources]]
-	[[10.a Resources#Cash|Cash]]
-	[[10.a Resources#Fortune|Fortune]]
-	[[10.a Resources#Mana|Mana]]
+[[Resources]]
+	[[Resources#Cash|Cash]]
+	[[Resources#Fortune|Fortune]]
+	[[Resources#Mana|Mana]]
 

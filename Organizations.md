@@ -31,7 +31,7 @@ An Organization is how the party is seen by others. The police will generally re
 The Organization starts with 2 cash, tier 0 and 0 reputation.
 
 ## Set up an office
-Location is important to both the theming of the game, and the clientele. An office location in [[15. Locations within the Crossroads#Underloft|Underloft]] will bring in possible lowlifes and criminals, while [[15. Locations within the Crossroads#Easthill|Easthill]] will possibly see more affluent members of society visiting the organization. See [[15. Locations within the Crossroads]] for descriptions on the locations. For one reason or another, some locations come with an initial tax seen below. GMs should use the descriptor to modify how other factions see the Org as appropriate. If a location is not included on this list, there is no tax to start there.
+Location is important to both the theming of the game, and the clientele. An office location in [[Locations within the Crossroads#Underloft|Underloft]] will bring in possible lowlifes and criminals, while [[Locations within the Crossroads#Easthill|Easthill]] will possibly see more affluent members of society visiting the organization. See [[Locations within the Crossroads]] for descriptions on the locations. For one reason or another, some locations come with an initial tax seen below. GMs should use the descriptor to modify how other factions see the Org as appropriate. If a location is not included on this list, there is no tax to start there.
 - Easthill
 - Northtown
 - The Circle
@@ -96,7 +96,7 @@ A fully kitted shop that allows for long term creations in the organization. A c
 New technology is enabling mankind to have more readily accessible communication devices. The org can openly broadcast their services, take calls, or discretely listen in to other calls
 
 **Laboratory**
-A lab with all the necessary tools to do long term research. The lab comes with **[[2. Core System#GRADE|High-Grade]]** items for research and development.
+A lab with all the necessary tools to do long term research. The lab comes with **[[Core System#GRADE|High-Grade]]** items for research and development.
 
 **Storefront**
 The organization operates from the back of another business, whether it be owned or not. The business can store up to 1 **Fame** or **Infamy** for the organization. This can only be expended by doing a job to remove it.
