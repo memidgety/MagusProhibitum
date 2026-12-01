@@ -5,9 +5,8 @@
 
 [[2.a Prepared Actions|Flashbacks]]
 
-[[3. Attributes|Attributes]]
 
-[[4. Skills and Attributes|Skills]]
+[[4. Skills and Attributes|Skills and Attributes]]
 
 [[5. Faults#Mires|Mires]]
 	[[5. Faults#Pushing yourself|Pushing Yourself]]
