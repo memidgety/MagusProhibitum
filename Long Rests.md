@@ -1,10 +1,10 @@
 After the crew finishes a score (succeed or fail), they take time to recover, regroup, and prepare for the next job. This is called a Long Rest. A Long Rest symbolizes a long enough time that rolling dice for each action would not be feasible.  
 
 A Long Rest is divided into 4 parts
-1. Pay. The Crew receives rewards for their last job
-2. Rep. The Crew adjust their reputation
-3. Snares. Other factions make their move alongside the Crew
-4. Rest. Characters prepare, recover, or advance other projects
+1. **Pay**. The Crew receives rewards for their last job
+2. **Rep**. The Crew adjust their reputation
+3. **Snares**. Other factions make their move alongside the Org
+4. **Rest**. Characters prepare, recover, or advance other projects
 
 ## Pay
 The Crew gain **cash** based on the nature of the job they just did.
