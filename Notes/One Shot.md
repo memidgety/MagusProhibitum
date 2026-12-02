@@ -4,4 +4,9 @@ Stop a Pegasus ritual into a nightmare - a night hag has taken the pegasus and s
 Find a missing Magus War artifact for a collector.
 Deface a statue in a bank
 
-(add this as a side objective/smoking gun)A cat goes missing.![[Radial Cat.png]]
+## A Cat goes missing
+(add this as a side objective/smoking gun)
+![[Radial Cat.png|92]]
+
+## Masqurade ball / gala
+ 
