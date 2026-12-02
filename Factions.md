@@ -63,7 +63,7 @@ Shilly's - A Mistress adjacent to Red Street, has thralls.
 
 Pixie Dusts - Gang of mostly Fey Bruisers. They user Knuckle Dusters.
 
-The Blackened Hand - A group of anarchists fighting for the reversal of Magus Prohibitum
+The Blackened Hand T4 - A group of anarchists fighting for the reversal of Magus Prohibitum
 
 18th street - Poverty stricken soldiers who have not gotten aid from the government that used them
 
@@ -101,6 +101,25 @@ Train yard workers -
 
 # Institutions
 ---
+## High Administration
+The current governing body of The City of Crossroads. The High Admin is situated at City Hall, filled with esteemed politicians, officials, clerks, nobles, and lords. It owns all the public spaces of the city, and spend most of the time upkeeping and creating public works, as well as enforce political policy onto its citizens.
+
+**Removal of safety regulations** 8-Track Faction Clock
+**Give Black Coats more power** 6-Track Faction Clock
+**Reversal of Previous Propositions** 12-track Faction Clock
+
+Location: City Hall Castle, at the intersection of Castlewalk, Underloft, and Dunsburgh.
+
+Notable NPCs: Duke Harrington III, Lord Elias, Baron Vik Fixalot, Lord Goss Graniteclaw, Lord Ailfor Silverwind, and Duchess Sabine Gladesong.
+
+Notable Assets: All public spaces, Tax payer Cash
+
+Allies:  CCPD, Black Coats, 
+
+Enemies: Adrian Moscone, The White Chapel Society
+
+Current Events: 
+
 ## City of Crossroads Police Department
 
 ## White Chapel Society
@@ -142,6 +161,12 @@ Enemies: ObScuRA
 Current Events: 
 
 
+# Mystics
+___
+
+
+# Industrial 
+___
 
 
 
