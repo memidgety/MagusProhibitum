@@ -27,8 +27,14 @@ This consequence represents a longer-lasting debility. When you take damage, you
 
 *Note: Some traits mark themselves, representing a toll on the body for their use*
 
-When a player takes 20 wounds, they become **Compromised** - losing capability related to what caused the wound. For instance, a character might be Compromised after sword fighting, losing the ability to use an arm, tearing their tendons, and there for not be able to use their two handed rifle. This extends to non-physical Compromises, such as a diplomat losing Confidence after a harsh debate, or a wizard losing their ability to focus their magic. Whatever the Compromised state of the character, they can keep acting in any other way that does not interfere with the Compromise until they recover enough wounds to lose the compromised state.
+When a player takes damage, they can instead opt to **mark** **faults** (see [[Faults#Resisting damage|Resisting Damage|]]).
 
 At 25 wounds+, the table repeats itself, adding additional stacking debuffs. A player would have greatly reduced impact, -2d, Cut 2, to another Compromised state.
 
-When a player takes damage, they can instead opt to **mark** **faults** (see [[Faults#Resisting damage|Resisting Damage|]]).
+### Tapped Out
+If a player fully marks out a trait, it becomes **Tapped Out** they lose access to the abilities of that trait. So a wizard that completely marks their **[[Professions#Arcane|Magical Caster]]** trait will no longer be able to reduce cut for casting. Likewise, a human tapped out on their **[[Racial Traits#Humans|Ironclad Mind]]** will now be susceptible to hallucinations, mesmerics and mental compulsions. Tapping out an ability does not mean a character loses those physical attributes, but simply they cannot leverage or use them effectively. A Feykin tapping out **[[Racial Traits#Feykin|Fey Stature]]** means they cannot leverage the benefits of their stature. They are still the same size, but look too weak to be large, or too exhausted to go into smaller spaces. 
+
+### Compromised
+When a player takes 20 wounds, they become **Compromised** - losing capability related to what caused the wound. For instance, a character might be Compromised after sword fighting, losing the ability to use an arm, tearing their tendons, and there for not be able to use their two handed rifle. This extends to non-physical Compromises, such as a diplomat losing Confidence after a harsh debate, or a wizard losing their ability to focus their magic. Whatever the Compromised state of the character, they can keep acting in any other way that does not interfere with the Compromise until they recover enough wounds to lose the compromised state.
+
+
