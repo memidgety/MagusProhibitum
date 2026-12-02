@@ -7,6 +7,8 @@
 [[Professions#Arcane|Arcane]]
 
 ## Enforcer
+#### Profession Advancement
+You **deflect** or **commit** violence
 #### Starting Skills
 - +2 **Skirmish** or **Break**
 - +1 **Command** or **Will**
@@ -34,6 +36,8 @@ Mark to increase impact when attacking at close quarters.
 
 ___
 ## Hunter
+#### Profession Advancement
+You **find** something or someone
 #### Starting Skills
 - +2 **Hunt** or **Skirmish**
 - +1 **Finesse** or **Stalk**
@@ -62,6 +66,8 @@ You gain a hunting companion. It obeys you to the best of its ability.
 
 ___
 ## Sleuth
+#### Profession Advancement
+You **discover** something
 #### Starting Skills
 - +2 **Intuit** or **Study**
 - +1 **Stalk** or **Finesse**
@@ -90,6 +96,8 @@ When you use a **Prepared Action** to access tools, you take 1 less **fault** or
 
 ___
 ## Socialite
+#### Profession Advancement
+You **socialize** with someone
 #### Starting Skills
 - +2 Command or Charm or Deceive
 - +1 Intuit or Study
@@ -117,6 +125,8 @@ You may mark this trait to **[[Faults#Aiding an Ally|aid another]]**.
 
 ___
 ## Artisan
+#### Profession Advancement
+You solve a problem with **cunning** or **equipment**
 #### Starting Skills
 - +2 Manipulate or Study
 - +1 Wreck, Sense, Study, Focus or Channel
@@ -144,6 +154,8 @@ You can spot weaknesses in objects, granting a **+1d** to setup actions.
 
 ___
 ## Adherent
+#### Profession Advancement
+You solve a problem with **wisdom**
 #### Starting Skills
 - +2 Focus or Will
 - +1 Stalk or Endure
@@ -171,6 +183,8 @@ Push yourself to ignore all wound penalties for the rest of the scene.
 
 ___
 ## Arcane
+#### Profession Advancement
+You **learn** or **enact** with magic
 #### Starting Skills
 - +2 Focus or Will
 - +1 Study or Intuit
