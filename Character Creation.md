@@ -17,7 +17,9 @@
 8. Make a Friend and Rival from another [[Factions|Faction]]
 	1. Are they a close friend, trustworthy ally, family member, lover?
 	2. Are the a rival, enemy, betrayed partner, etc?
-9. Choose a name and describe your character
-10. [[Gear|Gear]] is picked before a job
+9. Create 2 [[Goals]] for your character
+	1. 1 Goal should be a short term goal, and another should be a long term goal
+10. Choose a name and describe your character
+11. [[Gear|Gear]] is picked before a job
 	1. Pick a Defining Item
 	
