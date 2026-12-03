@@ -75,25 +75,25 @@ You **discover** something
 **Discerning Eye** 4-Track
 You can tell a fake, forgery, or counterfeit item at a glance.
 
-**Truthseeker** 3-Track
+**Truthseeker** 3-Track  
 You can always tell when someone is lying to you.
 
-**Cloak & Dagger** 3-Track
+**Cloak & Dagger** 3-Track  
 When you use a disguise or other form of covert misdirection, you get **+1d** to rolls to confuse or deflect suspicion. When you throw off your disguise, the resulting surprise gives you the initiative in the situation.
 
-**Mesmer** 3-Track
+**Mesmer** 3-Track  
 When you socially interact with someone, you may cause them to forget that it’s happened until they next interact with you.
 
-**Silver Tongue** 3-Track Trait
+**Silver Tongue** 3-Track Trait   
 Gain **+1d** when making an excuse to not have a confrontation (physical or social). You must leave the area after this.
 
-**Plant and Palm** 3-Track Trait
+**Plant and Palm** 3-Track Trait  
 Gain **+1d** to take or place small items.
 
-**Tools of the Trade** 3-Track Trait
+**Tools of the Trade** 3-Track Trait  
 When you use a **Prepared Action** to access tools, you take 1 less **fault** or have **+1 Impact**.
 
-**Functioning Vice** 1-Track Trait
+**Functioning Vice** 1-Track Trait  
 Your vice lubricates ideas and actions to you. When you take a roll, you may spend **Fault** to increase the result of the dice by that amount.
 
 ___
@@ -101,13 +101,13 @@ ___
 #### Profession Advancement
 You **socialize** with someone
 #### Starting Skills
-- +2 Command or Charm or Deceive
-- +1 Intuit or Study
+- +2 **Command** or **Charm** or **Deceive**
+- +1 **Intuit** or **Study**
 #### Traits
-**Life of the Party** 3-Track
+**Life of the Party** 3-Track  
 During a [[Long Rests|long rest]], you may give yourself or another crew member +1 long rest activity.
 
-**Work Never Stops** 4-Track Trait
+**Work Never Stops** 4-Track Trait  
 At the end of downtime, you may mark this trait to gain +2 Cash.
 
 **On the List** 3-Track Trait
@@ -130,8 +130,8 @@ ___
 #### Profession Advancement
 You solve a problem with **cunning** or **equipment**
 #### Starting Skills
-- +2 Manipulate or Study
-- +1 Break, Sense, Study, Focus or Will
+- +2 **Manipulate** or **Study**
+- +1 **Break**, **Sense**, **Study**, **Focus** or **Will**
 #### Traits
 **Well Equipped** 2-Track
 You may take gear from any other profession list when choosing gear.
@@ -159,8 +159,8 @@ ___
 #### Profession Advancement
 You solve a problem with **wisdom**
 #### Starting Skills
-- +2 Focus or Will
-- +1 Stalk or Endure
+- +2 **Focus** or **Will**
+- +1 **Stalk** or **Endure**
 #### Traits
 **Thank the Greater Powers** 2-Track Trait
 Once per job, you may take a **Prepared Action** without incurring any consequences. Describe how convenient the solution is - the solution doesn't even need to be set up prior, perhaps someone dropped a key, or there is ice covered ground so your opponent slips.
@@ -188,8 +188,8 @@ ___
 #### Profession Advancement
 You **learn** or **enact** with magic
 #### Starting Skills
-- +2 Focus or Will
-- +1 Study or Intuit
+- +2 **Focus** or **Will**
+- +1 **Study** or **Intuit**
 
 #### Traits
 **Magical Caster** 5-Track Trait
