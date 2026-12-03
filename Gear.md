@@ -11,6 +11,14 @@ You have access to all of the items on your character sheet. For each job, decid
 ## ARMOR
 If you have a type of armor that applies to the situation, you can mark an armor slot to reduce or avoid a consequence. Each armor category can reduce 2 wounds this way. Joe takes 3 wounds, which he must mark to his traits, but instead he opts to reduce 2 wounds from the hit, marking his armor, and marking 1 wound to his traits. 
 
+# Item Grade
+Grade refers to an items efficacy. Most items are of a normal grade, it doesn't need to be stated, but some items are of a **higher** or **lower grade.** When using a graded item, the impact is lessened or improved respectively from **Low-Grade** or **High-Grade** items. Defeating a graded item also makes it easier. Using a Higher grade item to defeat a lower grade item also reduces the penalty for a mixed or partial success.
+
+Examples include:
+- Tanner quietly picks a lock with his **High-Grade** lockpicks, a success grants him 3 successes in the job's clock - retrieve the documents.
+- Saffron shoots a lock with her **High-Grade** pistol and gets a mixed success. The guards respond, but her crew is already through the door moving to their next obstacle.
+- Eric uses a **Low Grade** wrench to fight his way out of what would be a desperate situation. Weapon in hand, he now is in a risky position, but has reduced effect from his improvised weapon.
+
 
 # Standard Items
 **A Blade or Two ◇**  
@@ -25,7 +33,7 @@ A heavy, single-shot, breech- loading firearm. Devastating at 20 paces, slow to 
 **A Large Weapon ◇◇**  
 A weapon meant for two hands. A battle-axe, greatsword, warhammer, or pole-arm. A hunting rifle. A blunderbuss. A bow or crossbow. 
 
-**An Unusual Weapon** ◇/◇◇  
+**An Unusual Weapon ◇/◇◇**  
 A curiosity or tool turned into a weapon. A whip, a flail, a hatchet, a shovel, a length of chain, a razor-edged fan, steel-toed boots.  
 
 **Armor ◇◇**  
@@ -39,6 +47,9 @@ A set of lockpicks. A small pry-bar. Vials of oil to silence squeaky hinges. A c
 **Climbing Gear ◇◇**   
 A large coil of rope. A small coil of rope. Grappling hooks. A small pouch of chalk dust. A climbing harness with loops and metal rings. A set of iron pitons and a small mallet. 
 
+**Clothes ◇**  
+A change of clothes, or another article of clothing such as a cloak.
+
 **Documents ◇**  
 A collection of slim volumes on a variety of topics, including a registry of the nobility, City Watch commanders, and other notable citizens. Blank pages, a vial of ink, a pen. A number of interesting maps. 
 
@@ -46,7 +57,7 @@ A collection of slim volumes on a variety of topics, including a registry of the
 Some matches. A vial of quicksilver. A pouch of black salt. A bottle of sunlight. A folded cloth with wind from the highest peaks. These implements may be several items as long as they can fit into a small clutch or bag.
 
 **Subterfuge supplies ◇**  
-A theatrical make- up kit. A selection of blank documents, ready for the forger’s hand. Costume jewelry. A reversible cloak and distinctive hat. A forged badge of office. [1 slot] 
+A theatrical make- up kit. A selection of blank documents, ready for the forger’s hand. Costume jewelry. A reversible cloak and distinctive hat. A forged badge of office. 
 
 **Demolition tools ◇◇**    
 A sledgehammer and iron spikes. Heavy drill. Crowbar. 
@@ -58,14 +69,30 @@ An assortment for detailed mechanist work: jeweler’s loupe, tweezers, a small 
 A simple oil lantern, a fancy electric lamp, or other light source.
 
 **Magical Focus ◇**  
-A necklace, pebble, bracelet, etc that helps channel a single spell so that the caster does not take 1 cut.
+A necklace, pebble, bracelet, etc that helps channel a single spell so that the caster does not take 1 cut. You may carry multiple Magical Foci.  
 **+Large ◇**  
-A larger magical focus that usually cannot be stowed easily such as a staff, 1 or 2 wands, a tome, a bag, a broom etc. Allows the caster to cast 3 different spells without taking 1 cut. Total 2 slots.
+A larger magical focus that usually cannot be stowed easily such as a staff, 1 or 2 wands, a tome, a bag, a broom etc. Allows the caster to cast 3 different spells without taking 1 cut -2 slots total.
 
-# Item Grade
-Grade refers to an items efficacy. Most items are of a normal grade, it doesn't need to be stated, but some items are of a **higher** or **lower grade.** When using a graded item, the impact is lessened or improved respectively from **Low-Grade** or **High-Grade** items. Defeating a graded item also makes it easier. Using a Higher grade item to defeat a lower grade item also reduces the penalty for a mixed or partial success.
+# Enforcer Items
+**High-Grade Melee Weapon ◇ / ◇◇**  
+An exquisite melee weapon of your choice. Small weapons take 1 slot, while large weapons take 2 slots.
 
-Examples include:
-- Tanner quietly picks a lock with his **High-Grade** lockpicks, a success grants him 3 successes in the job's clock - retrieve the documents.
-- Saffron shoots a lock with her **High-Grade** pistol and gets a mixed success. The guards respond, but her crew is already through the door moving to their next obstacle.
-- Eric uses a **Low Grade** wrench to fight his way out of what would be a desperate situation. Weapon in hand, he now is in a risky position, but has reduced effect from his improvised weapon.
+**Intimidating weapon ◇ / ◇◇**   
+A scary weapon that gives **+1 impact** for intimidating others. The 2 Slot version is even bigger and also gives **+1d** when intimidating.
+
+**Sap ◇**  
+A blunt weapon designed for disabling foes rather than killing. Has **+1 impact** when disabling enemies, and **-1 impact** when used to kill.
+
+Handcuffs 
+Durable manacles for keeping someone bound.
+
+# Hunter Items
+**High-Grade Ranged Weapon ◇ / ◇◇**  
+An exquisite ranged weapon of your choice. Small weapons take 1 slot, while large weapons take 2 slots.
+# Sleuth Items
+
+# Socialite Items
+
+# Adherent Items
+
+# Arcane Items
