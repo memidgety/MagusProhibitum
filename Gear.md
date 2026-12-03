@@ -16,7 +16,7 @@ If you have a type of armor that applies to the situation, you can mark an armor
 A Blade or Two ◇ 
 Perhaps you carry a simple fighting knife. Or two curved swords. Or a rapier and stiletto. Or a heavy butcher’s cleaver. 
 
-Throwing Knives ◇ 
+Throwing Knives ◇ <br>
 Several light blades, easy to conceal. 
 
 A Pistol ◇ 
