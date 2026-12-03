@@ -13,17 +13,20 @@ If you have a type of armor that applies to the situation, you can mark an armor
 
 
 # Standard Items
-A Blade or Two: Perhaps you carry a simple fighting knife. Or two curved swords. Or a rapier and stiletto. Or a heavy butcher’s cleaver. [1 slot] 
+A Blade or Two ◇ 
+Perhaps you carry a simple fighting knife. Or two curved swords. Or a rapier and stiletto. Or a heavy butcher’s cleaver. 
 
-Throwing Knives: Several light blades, easy to conceal. [1 slot] 
+Throwing Knives ◇ 
+Several light blades, easy to conceal. 
 
-A Pistol: A heavy, single-shot, breech- loading firearm. Devastating at 20 paces, slow to reload. [1 slot] 
+A Pistol ◇ 
+A heavy, single-shot, breech- loading firearm. Devastating at 20 paces, slow to reload. 
 
 A Large Weapon: A weapon meant for two hands. A battle-axe, greatsword, warhammer, or pole-arm. A hunting rifle. A blunderbuss. A bow or crossbow. [2 slots] 
 
 An Unusual Weapon: A curiosity or tool turned into a weapon. A whip, a flail, a hatchet, a shovel, a length of chain, a razor-edged fan, steel-toed boots. [1 slot] 
 
-Armor: A thick leather tunic plus reinforced gloves and boots. [2 slots] +Heavy: The addition of chain mail, metal plates, a metal helm. [3 slots] The load for heavy armor is in addition to normal armor—5 load total. 
+Armor ◇◇: A thick leather tunic plus reinforced gloves and boots. [2 slots] +Heavy ◇◇◇: The addition of chain mail, metal plates, a metal helm. [3 slots] The load for heavy armor is in addition to normal armor—5 load total. 
 
 Burglary Gear: A set of lockpicks. A small pry-bar. Vials of oil to silence squeaky hinges. A coil of wire and fishing hooks. A small pouch of fine sand. [1 slot] 
 
