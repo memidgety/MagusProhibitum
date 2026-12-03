@@ -13,6 +13,17 @@ A serious complication is more severe: reinforcements surround and trap you, the
 This consequence represents shifting circumstance. You had an opportunity to achieve your goal with this action, but it slips away. To try again, you need a new approach - usually a new form of action or a change in circumstances. Maybe you tried to Skirmish with the noble to trap her on the balcony, but she evades your maneuver and leaps out of reach. If you want to trap her now you’ll have to try another way - maybe by charming her with your dashing personality.
 
 ### Damage
+When a character should take damage from a failed attack roll, traps, or even a high fall, it marks their traits. Usually the player will get to determine which traits are damaged, unless there is a situation where a specific trait was used, the GM may have some of the damage go to that trait. It usually makes sense for physical traits to take physical damage, and mental traits take mental damage, but one can feel physically drained from a mental encounter and vice versa.  
+
+Damage can be split in a few broad categories:  
+**Minor Damage 1**  
+Damage most characters can shrug off or deflect onto the [[Faults]] or [[Gear#ARMOR|Armor]].  
+**Normal Damage 2-3**  
+Most damage taken when participating in dangerous brawls or shootouts. These are cuts, hits hard enough to almost break bones, and even grazing gunshot wounds.  
+**Severe Damage 4-5**  
+This damage should be reserved for the most impacting moments of combat - only one or two of these should happen per combat, if at all. A hit of this caliber will often knock out a trait or two. *A sword thrust through the gut, a gun shot square into the chest, or even a bomb blowing up near a character.*  
+**Excessive Damage 6+ or Compromised State**  
+Excessive damage should only be received if the player knows they are pushing it. This is really for character driving moments of heroism or stupidity. Examples for this are hard to come by in play, but are usually predicated with someone throwing caution into the wind. *Running towards a minigun emplacement with no cover. Jumping on a grenade. Swimming through acid.*
 
 ___
 ## Wounds
@@ -36,4 +47,6 @@ When a player takes 20 wounds, they become **Compromised** - losing capability r
 
 
 ### Damage Overflow
+In Magus Prohibitum, your character dies when you say they die. If narratively you wish to push on without your traits, you can stagger onto your feet and throw more punches. This does not come without consequences though. When you take more damage than your tracks allow, excess wounds go into **Overflow**. All healing must be taken out of Overflow before any other traits can be healed.  
 
+*An alternate ruling is that a player may not be able to play a character until they have no Overflow once a job is completed*
