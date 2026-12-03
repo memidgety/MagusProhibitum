@@ -45,7 +45,10 @@ The Crew is not the only faction vying for power in the region - other factions 
 
 **Activities** is where a Character can pursue interests outside of the job - Tend to their wounds,  Acquire an asset, work on a long-term project, Hone their skills, or indulge in their vices. Each Character gets **1 Long Rest Activity** and can spend **1 Cash** to get more activities. 
 
-Before taking their Activities, each character should check on their [[Goals]]. 
+Before taking their Activities, each character should check on their [[Goals]].
+-  If you have completed your **short-term** goal, heal **1 Fault**
+- If you have made progress towards your **Long-Term** Goal, heal **1 Fault**
+- If you have completed your **Long-Term** Goal, heal **3 Faults**
 ### Healing Wounds
 
 Everyone heals 2 Wounds in each Long Rest. You can take a Heal Activity to get half of a trait rounded down. You may roll for healing, when you do, failure heals 1 wound, a partial success heals for half of a trait rounded down, and a full success heals a trait fully.
