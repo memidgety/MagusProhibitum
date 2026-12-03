@@ -12,6 +12,8 @@ A serious complication is more severe: reinforcements surround and trap you, the
 ### Lost opportunity
 This consequence represents shifting circumstance. You had an opportunity to achieve your goal with this action, but it slips away. To try again, you need a new approach - usually a new form of action or a change in circumstances. Maybe you tried to Skirmish with the noble to trap her on the balcony, but she evades your maneuver and leaps out of reach. If you want to trap her now you’ll have to try another way - maybe by charming her with your dashing personality.
 
+### Damage
+
 ___
 ## Wounds
 This consequence represents a longer-lasting debility. When you take damage, you take damage to your traits. **Mark trait boxes equal to the number of wounds you take**. If all the boxes of a trait are marked, you lose the ability to use the trait until you clear at least one box of the trait. These marked traits represent the number of wounds and how capable the character is. Once a certain number of wounds are reached, penalties start to hinder your performance. Each of these breakpoints is called a **Wound Tier**.
@@ -32,4 +34,6 @@ If a player fully marks out a trait, it becomes **Tapped Out** they lose access 
 ### Compromised
 When a player takes 20 wounds, they become **Compromised** - losing capability related to what caused the wound. For instance, a character might be Compromised after sword fighting, losing the ability to use an arm, tearing their tendons, and there for not be able to use their two handed rifle. This extends to non-physical Compromises, such as a diplomat losing Confidence after a harsh debate, or a wizard losing their ability to focus their magic. Whatever the Compromised state of the character, they can keep acting in any other way that does not interfere with the Compromise until they recover enough wounds to lose the compromised state.
 
+
+### Damage Overflow
 

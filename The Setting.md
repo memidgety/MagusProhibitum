@@ -24,3 +24,4 @@ Everyone in The City is looking for a career to call their own. Craftsmen, suppl
 **Your characters are Professionals**
 Let the dice handle the rolls sometimes. You don't need to come up with the how, why, or when. Your characters are experienced individuals living in a tough city. *How did Precious know the guards were coming? How did Glugh know to bring his nail-tipped bat?* They are prepared enough to know how and what things will happen.
 
+**This is your story, you are the hero**
