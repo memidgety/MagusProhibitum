@@ -13,13 +13,13 @@ If you have a type of armor that applies to the situation, you can mark an armor
 
 
 # Standard Items
-A Blade or Two ◇ 
+A Blade or Two ◇  
 Perhaps you carry a simple fighting knife. Or two curved swords. Or a rapier and stiletto. Or a heavy butcher’s cleaver. 
 
-Throwing Knives ◇ <br>
+Throwing Knives ◇  
 Several light blades, easy to conceal. 
 
-A Pistol ◇ 
+A Pistol ◇  
 A heavy, single-shot, breech- loading firearm. Devastating at 20 paces, slow to reload. 
 
 A Large Weapon: A weapon meant for two hands. A battle-axe, greatsword, warhammer, or pole-arm. A hunting rifle. A blunderbuss. A bow or crossbow. [2 slots] 
