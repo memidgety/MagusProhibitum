@@ -131,7 +131,7 @@ ___
 You solve a problem with **cunning** or **equipment**
 #### Starting Skills
 - +2 Manipulate or Study
-- +1 Wreck, Sense, Study, Focus or Channel
+- +1 Break, Sense, Study, Focus or Will
 #### Traits
 **Well Equipped** 2-Track
 You may take gear from any other profession list when choosing gear.
