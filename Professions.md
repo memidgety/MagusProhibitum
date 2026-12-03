@@ -94,7 +94,7 @@ Gain **+1d** to take or place small items.
 When you use a **Prepared Action** to access tools, you take 1 less **fault** or have **+1 Impact**.
 
 **Functioning Vice** 1-Track Trait
-Your vice lubricates ideas and actions to you. When you take a roll, you may spend **Fault** to increase the result of the dice.
+Your vice lubricates ideas and actions to you. When you take a roll, you may spend **Fault** to increase the result of the dice by that amount.
 
 ___
 ## Socialite
