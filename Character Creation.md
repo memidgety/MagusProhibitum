@@ -19,6 +19,7 @@
 	2. Are the a rival, enemy, betrayed partner, etc?
 9. Create 2 [[Goals]] for your character
 	1. 1 Goal should be a short term goal, and another should be a long term goal
+	2. You should AT LEAST have a short term goal to start
 10. Choose a name and describe your character
 11. [[Gear|Gear]] is picked before a job
 	1. Pick a Defining Item
