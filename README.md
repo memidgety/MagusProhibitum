@@ -13,7 +13,7 @@
 | [[Faults]]                 |                                     |
 | [[Consequences & Wounds]]  |                                     |
 | [[Character Creation]]     |                                     |
-| [[Backgrounds]]            |                                     |
+| [[Backgrounds]]            | [[Goals]]                           |
 | [[Racial Traits]]          |                                     |
 | [[Professions]]            |                                     |
 | [[Gear]]                   | [[Resources]]                       |
