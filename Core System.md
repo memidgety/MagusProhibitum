@@ -65,7 +65,7 @@ In situations where something has a serious effect on a track, you'll be able to
 If you are using an attribute for a roll, you have reduced effect with the roll.
 
 ### GRADE
-Grade refers to an items efficacy. Most items are of a normal grade, it doesn't need to be stated, but some items are of a **higher** or **lower grade.** When using a graded item, the impact is lessened or improved respectively from **Low-Grade** or **High-Grade** items. Defeating a graded item also makes it easier or harder. Using a Higher grade item to defeat a lower grade item also reduces the penalty for a mixed or partial success.
+Grade refers to an items efficacy. Most items are of a normal grade, it doesn't need to be stated, but some items are of a **higher** or **lower grade.** When using a graded item, the impact is lessened or improved respectively from **Low-Grade** or **High-Grade** items. Defeating a graded item also makes it easier. Using a Higher grade item to defeat a lower grade item also reduces the penalty for a mixed or partial success.
 
 Examples include:
 - Tanner quietly picks a lock with his **High-Grade** lockpicks, a success grants him 3 successes in the jobs clock - retrieve the documents.
