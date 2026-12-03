@@ -18,7 +18,7 @@
 | [[Professions]]            |                                     |
 | [[Gear]]                   | [[Resources]]                       |
 | [[Magic]]                  |                                     |
-| [[Jobs]]                   |                                     |
+| [[Jobs]]                   | [[Character Advancement]]           |
 | [[Long Rests]]             |                                     |
 | [[The City of Crossroads]] | [[Locations within the Crossroads]] |
 | [[Vice\|Vices]]            |                                     |
