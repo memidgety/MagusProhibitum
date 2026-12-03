@@ -14,3 +14,9 @@ Being a professional often means working with others, and when you work with oth
 	- Arcanes **learn** or **enact** with magic
 
 
+When a character accumulates 9 experience, it becomes a **Learning Opportunity**. Clear the experience tracker and mark the Learning Opportunity Track. You can save up to 3 Learning Opportunities.
+
+During a **[[Long Rests#Long Rest Activities|Long Rest Activity]]** you may spend your Learning Opportunities as follows:
+- Spend 1 Learning opportunity to increase a **[[Skills and Attributes|Skill]]** by 1, up to 3
+- Spend 2 Learning opportunities to get a **[[Professions|Profession Trait]]** or a **[[Racial Traits|Racial Trait]]**
+	- *Racial traits can be flavored as a learning of a skill, or something more drastic when it comes to traits that change physical appearance.*
