@@ -24,4 +24,6 @@ Everyone in The City is looking for a career to call their own. Craftsmen, suppl
 **Your characters are Professionals**
 Let the dice handle the rolls sometimes. You don't need to come up with the how, why, or when. Your characters are experienced individuals living in a tough city. *How did Precious know the guards were coming? How did Glugh know to bring his nail-tipped bat?* They are prepared enough to know how and what things will happen.
 
-**This is your story, you are the hero**
+**Death can wait**
+This is a game where we tell stories of resilience, tenacity, and the ability to overcome obstacles. This is a *fantasy* game. Your character dies when you say they die. Does this mean you should jump into danger with no consequences? No. But you can take those hits and get back up. The system is designed to make it harder for you to continue as you take wounds, but know that you can keep fighting even when it seems like you shouldn't.
+
