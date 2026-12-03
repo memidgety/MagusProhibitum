@@ -4,7 +4,7 @@ A Long Rest is divided into 4 parts
 1. **Pay**. The Crew receives rewards for their last job
 2. **Rep**. The Crew adjust their reputation
 3. **Snares**. Other factions make their move alongside the Org
-4. **Rest**. Characters prepare, recover, or advance other projects
+4. **Rest**. Characters prepare, check goals, recover, or advance other projects
 
 ## Pay
 The Crew gain **cash** based on the nature of the job they just did.
@@ -41,9 +41,11 @@ The Crew is not the only faction vying for power in the region - other factions 
 | **4/5** |          |     Black Mail      |                      | Better Opportunities |        |
 |  **6**  | War      |       Rivals        | Magical Complication |                      |        |
 
-## Rest
+## Long Rest Activities
 
-Rest is where a Character can pursue interests outside of the job - Tend to their wounds,  Acquire an asset, work on a long-term project, Hone their skills, or indulge in their vices. 
+**Activities** is where a Character can pursue interests outside of the job - Tend to their wounds,  Acquire an asset, work on a long-term project, Hone their skills, or indulge in their vices. Each Character gets **1 Long Rest Activity** and can spend **1 Cash** to get more activities. 
+
+Before taking their Activities, each character should check on their [[Goals]]. 
 ### Healing Wounds
 
 Everyone heals 2 Wounds in each Long Rest. You can take a Heal Activity to get half of a trait rounded down. You may roll for healing, when you do, failure heals 1 wound, a partial success heals for half of a trait rounded down, and a full success heals a trait fully.
