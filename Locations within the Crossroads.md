@@ -30,3 +30,5 @@ A middle-class district of modest townhouses, local shops, family run businesses
 
 
 Snake Eyes Casino
+
+Chandelier Opera House
