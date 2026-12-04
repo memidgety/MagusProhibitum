@@ -33,7 +33,7 @@ Magus Prohibitum uses six-sided dice. You roll several at once and read the sing
 
 |      Roll      | Failure | Partial Success | Full Success |
 | :------------: | :-----: | :-------------: | :----------: |
-| Track Progress |         |     ■ or ■■     |      ■■      |
+| Track Progress |         | **◆** or **◆◆** |    **◆◆**    |
 
 If you ever need to roll but you have zero (or negative) dice, roll two dice and take the single lowest result. You can’t roll a full success when you have zero dice.
 
@@ -55,9 +55,9 @@ If you have no other option and need to the roll at zero dice, roll two dice and
 ### POSITION
 The possible results of the action roll depend on your character’s position. There are three positions: **controlled, risky**, and **desperate**. If you’re in a controlled position, the possible consequences are less serious. If you’re in a desperate position, the consequences can be severe. If you’re somewhere in between, it’s risky - usually considered the “default” position for most actions. 
 
-|  Position   | Controlled | Risky | Desperate |
-| :---------: | :--------: | :---: | :-------: |
-| Consequence |   ■𐄂𐄂    | ■■𐄂  |    ■■■    |
+|  Position   | Controlled |  Risky  | Desperate |
+| :---------: | :--------: | :-----: | :-------: |
+| Consequence |  **◆◇◇**   | **◆◆◇** |  **◆◆◆**  |
 
 ### IMPACT
 In situations where something has a serious effect on a track, you'll be able to mark more than the standard two boxes. Each additional Impact adds a mark, while reduced impact removes a mark. If you have no impact for a particular action, it is best to try another angle.
@@ -99,3 +99,5 @@ If you want to achieve more than you’d usually be able to, you can cut 1 resul
 
 # MARKING TRACKS
 An important metric for gauging progressing in Magus Prohibitum are Tracks and Clocks. They are different shapes for the same idea, a **progress bar**. Some tracks want to be emptied, some want to be filled. A track labeled "Escape the cops" probably wants to be filled, but your [[Faults|Faults]] are something you want emptied. When you mark a track, you simply mark - cross-out, fill-in, dot, etc - the left most empty box.
+
+When you see boxes **◇** next to traits or events in this book, it represents the number of tracks that trait or event has. For instance, **Ironclad Mind ◇◇◇◇** means the trait has a 4 length Track. 
