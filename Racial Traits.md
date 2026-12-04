@@ -21,7 +21,7 @@
 
 ### Humans
 ___
-**Tough as Nails** 4-Track Trait
+**Tough as Nails ** 4-Track Trait
 You’re a natural survivor. Rolls made to heal an injury you're suffering from treat partial successes as full successes.
 
 **Strong Stomach** 3-Track Trait

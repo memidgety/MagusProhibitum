@@ -13,25 +13,25 @@ You **deflect** or **commit** violence
 - +2 **Skirmish** or **Break**
 - +1 **Command** or **Will**
 #### Traits
-**Bodyguard**  4-Track
+**Bodyguard ◇◇◇◇    
 When you protect a teammate, you may make a skill check with 1 cut to reduce the wounds by that amount, you then take the reduced damage. When you gather info to anticipate possible threats in the current situation, you get +1 impact.
 
-**Leader** 3-Track
+**Leader ◇◇◇**   
 When you set up an ally, you get **improved position** for the action.
 
-**Mule** 3-Track
+**Mule ◇◇◇**  
 Add +2 to your load limits; for instance Light: 5; Normal: 7; Heavy: 8;  
 
-**Hercules** 2-Track
+**Hercules ◇◇**   
 When you push yourself, you *display superhuman levels of strength,* and you do not take cut from Toughness based actions.
 
-**Just a Scratch** 3-Track
+**Just a Scratch ◇◇◇**  
 When you take the Heal Wounds [[Long Rests#Healing Wounds|long rest]] action, you heal half of your traits rounded up.
 
-**Warded** 1-Track
+**Warded ◇**  
 Magic affecting you takes -1 impact. When dispelling magics, you do not take cut. 
 
-**Caution to the Wind** 4-Track Trait
+**Caution to the Wind ◇◇◇◇**  
 Mark to increase impact when attacking at close quarters.
 
 ___
@@ -42,25 +42,25 @@ You **find** something or someone
 - +2 **Hunt** or **Skirmish**
 - +1 **Finesse** or **Stalk**
 #### Traits
-**Focused Shot** □□□□ 4-Track Trait
+**Focused Shot ◇◇◇◇**   
 Mark to **increase impact** when attacking at long range.
 
-**Precise Aim** □□□ 3-Track Trait
+**Precise Aim ◇◇◇**  
 You can target attacks precisely (such as when aiming for a weak point) **without cutting** for difficulty.
 
-**High Ground** □□□□ 4-Track 
+**High Ground ◇◇◇◇**   
 **Increase impact** on any successful action taken whilst you have the high ground.
 
-**Urban Jungle** □□□□ 4-Track
+**Urban Jungle ◇◇◇◇**  
 Mark to sprint up a surface that would usually require you to climb it, even if it’s unstable.
 
-**Magical Dowsing** □□□ 3-Track Trait
+**Magical Dowsing ◇◇◇**  
 You gain **+1 impact** when tracking supernatural sources (including supernatural races).
 
-**Singular Mark** □□ 2-Track Trait
+**Singular Mark ◇◇** 
 You may choose a **target** to be your focus. Any roll made to finishing your objective against said target gain **+1d** or **+1 impact**
 
-**Mans Best Friend** □□□ 3-Track Trait
+**Mans Best Friend ◇◇◇**  
 You gain a hunting companion. It obeys you to the best of its ability.
 
 
@@ -72,28 +72,28 @@ You **discover** something
 - +2 **Intuit** or **Study**
 - +1 **Stalk** or **Finesse**
 #### Traits
-**Discerning Eye** 4-Track
+**Discerning Eye ◇◇◇◇**  
 You can tell a fake, forgery, or counterfeit item at a glance.
 
-**Truthseeker** 3-Track  
+**Truthseeker ◇◇◇**    
 You can always tell when someone is lying to you.
 
-**Cloak & Dagger** 3-Track  
+**Cloak & Dagger ◇◇◇**   
 When you use a disguise or other form of covert misdirection, you get **+1d** to rolls to confuse or deflect suspicion. When you throw off your disguise, the resulting surprise gives you the initiative in the situation.
 
-**Mesmer** 3-Track  
+**Mesmer ◇◇◇**   
 When you socially interact with someone, you may cause them to forget that it’s happened until they next interact with you.
 
-**Silver Tongue** 3-Track Trait   
+**Silver Tongue ◇◇◇**    
 Gain **+1d** when making an excuse to not have a confrontation (physical or social). You must leave the area after this.
 
-**Plant and Palm** 3-Track Trait  
+**Plant and Palm ◇◇◇**  
 Gain **+1d** to take or place small items.
 
-**Tools of the Trade** 3-Track Trait  
+**Tools of the Trade ◇◇◇**    
 When you use a **Prepared Action** to access tools, you take 1 less **fault** or have **+1 Impact**.
 
-**Functioning Vice** 1-Track Trait  
+**Functioning Vice ◇**  
 Your vice lubricates ideas and actions to you. When you take a roll, you may spend **Fault** to increase the result of the dice by that amount.
 
 ___
@@ -104,26 +104,26 @@ You **socialize** with someone
 - +2 **Command** or **Charm** or **Deceive**
 - +1 **Intuit** or **Study**
 #### Traits
-**Life of the Party** 3-Track  
+**Life of the Party ◇◇◇**    
 During a [[Long Rests|long rest]], you may give yourself or another crew member +1 long rest activity.
 
-**Work Never Stops** 4-Track Trait  
+**Work Never Stops ◇◇◇◇**  
 At the end of downtime, you may mark this trait to gain +2 Cash.
 
-**On the List** 3-Track Trait
+**On the List ◇◇◇**  
 You always have access to events that require invitation.
 
-**I know a Guy** 3-Track Trait
+**I know a Guy ◇◇◇**  
 In a situation in which you need aid, you can mark this trait to know someone who can help where applicable. The helper has **+2d** on a skill or a **regular grade item** you can borrow. You may mark a fault to assist the helper, or mark 2 faults for a **High Grade Item.** Note this only works if the person can readily be available - for instance, you cannot use this to have someone show up inside of a rival hideout.
 
-**Trust in me** 4-Track Trait
+**Trust in me ◇◇◇◇**  
 You get **+1d** vs. a target with whom you have an intimate relationship.
 
-**Gossip Network** 4-Track Trait
+**Gossip Network ◇◇◇◇** 
 Gain **+1 Impact** when using gossip sources throughout the city.
 
-**Inspirational Companion** 5-Track Trait
-You may mark this trait to **[[Faults#Aiding an Ally|aid another]]**.
+**Inspirational Companion ◇◇◇◇◇**  
+You may mark this trait to **[[Faults#Aiding an Ally|aid another]]** without marking fault.
 
 ___
 ## Artisan
