@@ -1,10 +1,10 @@
 ## Contents
-[[Professions#Enforcer|Enforcer]]
-[[Professions#Hunter|Hunter]]
-[[Professions#Sleuth|Sleuth]]
-[[Professions#Socialite|Socialite]]
-[[Professions#Adherent|Adherent]]
-[[Professions#Arcane|Arcane]]
+[[Professions#Enforcer|Enforcer]]  
+[[Professions#Hunter|Hunter]]  
+[[Professions#Sleuth|Sleuth]]  
+[[Professions#Socialite|Socialite]]  
+[[Professions#Adherent|Adherent]]  
+[[Professions#Arcane|Arcane]]  
 
 ## Enforcer
 #### Profession Advancement
@@ -13,7 +13,7 @@ You **deflect** or **commit** violence
 - +2 **Skirmish** or **Break**
 - +1 **Command** or **Will**
 #### Traits
-**Bodyguard ◇◇◇◇    
+**Bodyguard ◇◇◇◇**    
 When you protect a teammate, you may make a skill check with 1 cut to reduce the wounds by that amount, you then take the reduced damage. When you gather info to anticipate possible threats in the current situation, you get +1 impact.
 
 **Leader ◇◇◇**   
@@ -133,22 +133,22 @@ You solve a problem with **cunning** or **equipment**
 - +2 **Manipulate** or **Study**
 - +1 **Break**, **Sense**, **Study**, **Focus** or **Will**
 #### Traits
-**Well Equipped** 2-Track
+**Well Equipped ◇◇**  
 You may take gear from any other profession list when choosing gear.
 
-**Gearhead**  3-Track
+**Gearhead ◇◇◇**   
 When you make any gear, treat partials as full successes.
 
-**Artificer**  2-Track
+**Artificer ◇◇**  
 You do not take cut when making magic gear.
 
-**Connected** 4-Track Trait
+**Connected ◇◇◇◇**  
 During downtime, you get **+1 impact** when you acquire an asset
 
-**Ablative Armor** 4-Track Trait
+**Ablative Armor ◇◇◇◇**  
 When taking physical wounds, each track on this trait counts as two harm.
 
-**Sound Appraisal** 4-Track Trait
+**Sound Appraisal ◇◇◇◇**  
 You can spot weaknesses in objects, granting a **+1d** to setup actions.
 
 *tbd more crafting options*
@@ -162,25 +162,25 @@ You solve a problem with **wisdom**
 - +2 **Focus** or **Will**
 - +1 **Stalk** or **Endure**
 #### Traits
-**Thank the Greater Powers** 2-Track Trait
+**Thank the Greater Powers ◇◇**  
 Once per job, you may take a **Prepared Action** without incurring any consequences. Describe how convenient the solution is - the solution doesn't even need to be set up prior, perhaps someone dropped a key, or there is ice covered ground so your opponent slips.
 
-**Eye for an Eye** 3-Track Trait
+**Eye for an Eye ◇◇◇**  
 When you are wounded by an opponent, you may mark this trait to get **+1d** to any action towards that opponent until the end of the scene.
 
-**Shepard's Speech** 3-Track Trait
+**Shepard's Speech ◇◇◇**  
 You may **push yourself** to deescalate an enraged, desperate, or cornered opponent, you take **+1d** and improved effect. If you take on a personal risk - stepping into their reach, lowering your weapon, offering a meaningful concession, etc - you may mark 1 fault instead of 2 for pushing yourself.
 
-**Martyr** 1-Track Trait
+**Martyr ◇**  
 When you gain a **[[Consequences & Wounds#Wounds|wound tier]]**, your party gains **+1d** until the end of the scene.
 
-**Sanctuary** 4-Track Trait
+**Sanctuary ◇◇◇◇** 
 Whether it be the church, or a backroom of a store, there is always somewhere you can go to rest up. Anyone you take with you will receive hospitable treatment if they react in kind.
 
-**Guided by Faith** 3-Track Trait
+**Guided by Faith ◇◇◇**  
 If you are the first to act in a **desperate** situation, you make it a **risky** position instead.
 
-**Bloodied but Unbowed** 2-Track Trait
+**Bloodied but Unbowed ◇◇**  
 Push yourself to ignore all wound penalties for the rest of the scene. 
 
 ___
@@ -192,22 +192,22 @@ You **learn** or **enact** with magic
 - +1 **Study** or **Intuit**
 
 #### Traits
-**Magical Caster** 5-Track Trait
+**Magical Caster ◇◇◇◇◇**  
 When you cast a spell, you may mark this trait to **not take 1 cut**. This can be applied multiple times to reduce higher cut.
 
-**All Seeing Eye** 4-Track Trait
+**All Seeing Eye ◇◇◇◇**  
 Push yourself and mark this trait to open your senses to the magical. This affects everyone differently, but generally you cannot be lied to from magical means. You can see traces of magic, to see the aura of others. 
 
-**Ritualistic Casting** 2-Track Trait
+**Ritualistic Casting ◇◇**  
 When casting a ritual, you get **+1d** for the spell.
 
-**Summoner** 3-Track Trait
+**Summoner ◇◇◇**  
 You can call upon supernatural aid to help you. **Mark** this trait and **push yourself** to summon a supernatural being. You may have to strike a deal with it after the fact, this trait simply allows you to summon something. 
 
-**Occult Reputation** 3-Track Trait
+**Occult Reputation ◇◇◇**  
 When interacting with academies, guilds, or superstitious locals, you command respect, fear, or hospitality with them. Gain +1 impact when interacting with these factions.
 
-**Magical Rejuvenation** 5-Track Trait
+**Magical Rejuvenation ◇◇◇◇◇**  
 When healing, you may mark this trait. Each mark heals another wound. You cannot heal this trait in the downtime that you use it.
 
 *tbd* another trait
