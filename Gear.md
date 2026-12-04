@@ -11,6 +11,7 @@ You have access to all of the items on your character sheet. For each job, decid
 ## ARMOR
 If you have a type of armor that applies to the situation, you can mark an armor slot to reduce or avoid a consequence. Each armor category can reduce 2 wounds this way. Joe takes 3 wounds, which he must mark to his traits, but instead he opts to reduce 2 wounds from the hit, marking his armor, and marking 1 wound to his traits. 
 
+You may only have 1 type of armor per job.
 # Item Grade
 Grade refers to an items efficacy. Most items are of a normal grade, it doesn't need to be stated, but some items are of a **higher** or **lower grade.** When using a graded item, the impact is lessened or improved respectively from **Low-Grade** or **High-Grade** items. Defeating a graded item also makes it easier. Using a Higher grade item to defeat a lower grade item also reduces the penalty for a mixed or partial success.
 
@@ -80,19 +81,46 @@ An exquisite melee weapon of your choice. Small weapons take 1 slot, while large
 **Intimidating weapon ◇ / ◇◇**   
 A scary weapon that gives **+1 impact** for intimidating others. The 2 Slot version is even bigger and also gives **+1d** when intimidating.
 
-**Sap ◇**  
-A blunt weapon designed for disabling foes rather than killing. Has **+1 impact** when disabling enemies, and **-1 impact** when used to kill.
-
 Handcuffs 
 Durable manacles for keeping someone bound.
+
+**Riot Armor ◇◇◇**
+Adds an additional gear slot
 
 # Hunter Items
 **High-Grade Ranged Weapon ◇ / ◇◇**  
 An exquisite ranged weapon of your choice. Small weapons take 1 slot, while large weapons take 2 slots.
+
+**Trapping Tools ◇**  
+A kit with snares, trip hooks, wires and 
+
+**Monster Hunting Kit ◇**  
+Contains Stakes, silver bullets, small containers of alchemical fire, etc. Anything a hunter would need to weaken a supernatural creature.
+
+**Powered Optics ◇**  
+A powerful scope that can be used to spot far away details. Can be attached to a weapon to negate range penalties.
+
+**Fitting Armor ◇◇**
+Can take up to 3 damage.
+
 # Sleuth Items
+**High-Grade Burglary Gear ◇**  
+Similar to a Burglary Gear, but comes with High-Grade Lockpicks. 
+
+**Covert Sling ◇**  
+Appear 1 Load category lighter.
+
+
 
 # Socialite Items
+**High-Grade Clothing ◇**  
+The finest dress, a tailored suit and cuff-links, or a set of fine jewelry.
+
+**Reinforced Clothing ◇**  
+Can take 2 damage.
+# Artisan Items
 
 # Adherent Items
-
+**Sap ◇**  
+Knuckle Dusters or a blunt weapon designed for disabling foes rather than killing. Has **+1 impact** when disabling enemies, and **-1 impact** when used to kill.
 # Arcane Items
