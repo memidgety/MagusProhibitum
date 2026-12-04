@@ -16,12 +16,16 @@ This consequence represents shifting circumstance. You had an opportunity to ach
 When a character should take damage from a failed attack roll, traps, or even a high fall, it marks their traits. Usually the player will get to determine which traits are damaged, unless there is a situation where a specific trait was used, the GM may have some of the damage go to that trait. It usually makes sense for physical traits to take physical damage, and mental traits take mental damage, but one can feel physically drained from a mental encounter and vice versa.  
 
 Damage can be split in a few broad categories:  
+
 **Minor Damage 1**  
-Damage most characters can shrug off or deflect onto the [[Faults]] or [[Gear#ARMOR|Armor]].  
+Damage most characters can shrug off or deflect onto the [[Faults]] or [[Gear#ARMOR|Armor]]. Most often the consequence for a failed Controlled action, or a mixed success on a Risky Action.  
+
 **Normal Damage 2-3**  
-Most damage taken when participating in dangerous brawls or shootouts. These are cuts, hits hard enough to almost break bones, and even grazing gunshot wounds.  
+Most damage taken when participating in dangerous brawls or shootouts. These are cuts, hits hard enough to almost break bones, and even grazing gunshot wounds. Most often the consequence for a failed Risky Action, or a mixed success on a Desperate Action.  
+
 **Severe Damage 4-5**  
-This damage should be reserved for the most impacting moments of combat - only one or two of these should happen per combat, if at all. A hit of this caliber will often knock out a trait or two. *A sword thrust through the gut, a gun shot square into the chest, or even a bomb blowing up near a character.*  
+This damage should be reserved for the most impacting moments of combat - only one or two of these should happen per combat, if at all. A hit of this caliber will often knock out a trait or two. Most often the consequence for a failed Desperate Action.  *A sword thrust through the gut, a gun shot square into the chest, or even a bomb blowing up near a character.*  
+
 **Excessive Damage 6+ or Compromised State**  
 Excessive damage should only be received if the player knows they are pushing it. This is really for character driving moments of heroism or stupidity. Examples for this are hard to come by in play, but are usually predicated with someone throwing caution into the wind. *Running towards a minigun emplacement with no cover. Jumping on a grenade. Swimming through acid.*
 
