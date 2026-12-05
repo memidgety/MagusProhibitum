@@ -51,4 +51,17 @@ Before taking their Activities, each character should check on their [[Goals]].
 - If you have completed your **Long-Term** Goal, heal **3 Faults**
 ### Healing Wounds
 
-Everyone heals 2 Wounds in each Long Rest. You can take a Heal Activity to get half of a trait rounded down. You may roll for healing, when you do, failure heals 1 wound, a partial success heals for half of a trait rounded down, and a full success heals a trait fully.
+Everyone heals **2 Wounds** in each Long Rest. You can take a Heal Activity to get half of a trait rounded down. You may roll for healing, when you do, failure heals 1 wound, a partial success heals for half of a trait rounded down, and a full success heals a trait fully.
+
+|               | Failure | Mixed Success             | Success            |
+| ------------- | ------- | ------------------------- | ------------------ |
+| Amount Healed | 1 Wound | Half a Trait Rounded Down | Fully heal a Trait |
+
+### Work on a Project
+
+### Get an Asset
+
+### Power at a Cost
+
+### Partake in your Vice
+
