@@ -8,6 +8,8 @@ You have access to all of the items on your character sheet. For each job, decid
 - **6 slots:** Heavy. You’re slower. You look like an operative on a mission. 
 - **7-9 slots**: Encumbered. You’re overburdened and can’t do anything except move very slowly. Some special abilities increase the load limits. Some items count as two items for load (they have two connected boxes). *Items in italics don’t count toward your load.* You don’t need to select specific items now. 
 
+You may only select gear from your profession. If you would like to acquire gear from another profession, take the [[Long Rests#Long Rest Activities|Long Rest Action]] to acquire gear.
+
 ## ARMOR
 If you have a type of armor that applies to the situation, you can mark an armor slot to reduce or avoid a consequence. Each armor category can reduce 2 wounds this way. Joe takes 3 wounds, which he must mark to his traits, but instead he opts to reduce 2 wounds from the hit, marking his armor, and marking 1 wound to his traits. 
 
